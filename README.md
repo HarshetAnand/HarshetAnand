@@ -6,8 +6,8 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/harshet-anand"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://rentleapp.com"><img src="https://img.shields.io/badge/Rentle-4DC9C2?style=for-the-badge&logo=react&logoColor=white" /></a>
   <a href="mailto:harshet.a03@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://rentleapp.com"><img src="https://img.shields.io/badge/Rentle-4DC9C2?style=for-the-badge&logo=react&logoColor=white" /></a>
 </p>
 
 ## Currently
