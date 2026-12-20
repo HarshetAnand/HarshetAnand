@@ -25,7 +25,7 @@
 
 ## Background
 
-- Bachelor of Science in Computer Science and Data Science, University of Wisconsin-Madison (2025)
+- Bachelor of Science in Data Science and Computer Science, University of Wisconsin-Madison (2025)
 - Recognized in UW-Madison CDIS Student Spotlight (October 2024) and Department of Statistics Graduate Spotlight (May 2025)
 - Rentle featured in Wisconsin State Journal, Daily Cardinal, Badger Herald, and Wisconsin Alumni Association
 
@@ -69,7 +69,7 @@
 ## Featured Projects
 
 - **[Rentle](https://rentleapp.com):** Mobile-first student housing marketplace built with React Native, Firebase, Expo Router, and Google Places API
-- **[Lead Scoring Model](https://github.com/HarshetAnand/Lead-Scoring-Bank-Marketing):** Logistic regression lead scoring on UCI Bank Marketing data with AUC 0.91, score bucketing, and Streamlit demo
+- **[Lead Scoring Model](https://github.com/HarshetAnand/Lead-Scoring-Bank-Marketing):** Logistic regression lead scoring on UCI Bank Marketing data, tested for leakage and time drift (AUC 0.91 on a random split, 0.78 without call duration, 0.70 on a time-based split), with score bucketing and a Streamlit demo
 - **[Spreadsheet Cleaner](https://github.com/HarshetAnand/Spreadsheet-Cleaner):** AI-powered data cleaning web app built with Streamlit
 - **[COVID-19 State Clustering](https://github.com/HarshetAnand/COVID-19-State-Clustering):** Clustering US states by COVID-19 spread patterns using hierarchical clustering and K-means
 - **[MNIST Digit Classifier](https://github.com/HarshetAnand/MNIST-Digit-Classifier):** Neural network from scratch for handwritten digit classification
