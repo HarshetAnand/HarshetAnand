@@ -27,7 +27,8 @@
 
 - Bachelor of Science in Data Science and Computer Science, University of Wisconsin-Madison (2025)
 - Recognized in UW-Madison CDIS Student Spotlight (October 2024) and Department of Statistics Graduate Spotlight (May 2025)
-- Rentle featured in Wisconsin State Journal, Daily Cardinal, Badger Herald, and Wisconsin Alumni Association
+- Rentle featured in [Wisconsin State Journal](https://madison.com/news/local/education/university/article_555ce7fa-35b6-488e-8b4a-38416663dfba.html), [Daily Cardinal](https://www.dailycardinal.com/article/2026/04/uw-madison-student-creates-campus-housing-rental-marketplace-app), [Badger Herald](https://badgerherald.com/news/campus/2026/04/11/qa-recent-uw-grad-builds-free-housing-app-set-to-launch-in-september/), and [Wisconsin Alumni Association](https://www.uwalumni.com/alumni-notes/uw-madison-grad-builds-apartment-hunting-app-for-college-students/)
+- Guest speaker at UW-Madison's [StartUp Learning Community](https://business.wisc.edu/centers/weinert/blog/a-fantastic-fall-in-the-startup-learning-community-a-semester-of-learning-opportunities-and-great-programs-on-the-floor/) on building Rentle (October 2026)
 
 ## Tech Stack
 
